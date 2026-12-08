@@ -8,6 +8,9 @@ permalink: /teaching/
 POSC 4283/4299/5299 Housing Politics and Policy, <br>
 Instructor, Department of Political Science
 
+POSC 4281 Urban Public Policy, <br>
+Instructor, Department of Political Science 
+
 POSC 3202 Quantitative Data Analysis for Social Science, <br> 
 Instructor, Department of Political Science
 
