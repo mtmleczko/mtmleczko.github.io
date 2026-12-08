@@ -11,7 +11,7 @@ nav_exclude: true
 
 ## Publications
 
-- Mleczko, Matthew, Parker, Emily, and Tach, Laura. "How do LIHTC and Other Federal Place-Based Policies Shape Neighborhood Establishments?" *Housing Policy Debate*. Forthcoming.
+- Mleczko, Matthew, Parker, Emily, and Tach, Laura. "How do LIHTC and Other Federal Place-Based Policies Shape Neighborhood Establishments?" *Housing Policy Debate*. 0 (0): 1–30. https://doi.org/10.1080/10511482.2026.2740085.
   
 - Mleczko, Matthew. [“The Cumulative Exposure to Exclusionary Zoning in Impoverished Neighborhoods.”](https://doi.org/10.1215/00703370-12468457)
 *Demography* 63 (1): 213–39. https://doi.org/10.1215/00703370-12468457.
